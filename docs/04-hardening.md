@@ -22,10 +22,10 @@ Domain Risk Level: **50/100**
 | Non-admin users can add up to 10 computers to the domain | 10 | Set `ms-DS-MachineAccountQuota` to 0 |
 | Subnet declaration incomplete | 5 | Declared the `10.0.0.0/24` subnet in AD Sites and Services |
 
-![LAN Manager auth level](../screenshots/phase6-ntlm-authlevel-gpo.png)
-![Service account AES support](../screenshots/phase6-service-account-aes.png)
-![MachineAccountQuota set to 0](../screenshots/phase6-machineaccountquota.png)
-![AD Sites subnet declared](../screenshots/phase6-ad-sites-subnet.png)
+![LAN Manager auth level](../Screenshots/phase6-ntlm-authlevel-gpo.png)
+![Service account AES support](../Screenshots/phase6-service-account-aes.png)
+![MachineAccountQuota set to 0](../Screenshots/phase6-machineaccountquota.png)
+![AD Sites subnet declared](../Screenshots/phase6-ad-sites-subnet.png)
 
 ## Privileged Accounts — fixed
 
