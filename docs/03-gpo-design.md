@@ -44,6 +44,6 @@ Every GPO was verified on WIN11-01 with:
 gpresult /r /scope computer
 ```
 
-![gpresult output](../screenshots/gpo-list-workstation.png)
+![gpresult output](../Screenshots/gpo-list-workstation.png)
 
 and cross-checked against the exported HTML reports in `gpo-exports/`.
