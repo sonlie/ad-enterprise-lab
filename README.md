@@ -63,7 +63,7 @@ ad-enterprise-lab/
 - [Build Guide](docs/02-build-guide.md) — step-by-step setup, from domain promotion to client join
 - [GPO Design](docs/03-gpo-design.md) — policies implemented and their purpose
 - [Hardening](docs/04-hardening.md) — CIS-aligned changes, PingCastle before/after
-- [Lessons Learned](docs/05-lessons-learned.md) — real issues hit and how they were debugged
+- [Lessons Learned](docs/05-Lessons-Learned.md) — real issues hit and how they were debugged
 
 ## Why This Project
 
