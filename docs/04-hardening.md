@@ -5,7 +5,7 @@
 Ran PingCastle before making any changes to get a real starting point
 rather than assuming what needed fixing:
 
-![PingCastle before](../screenshots/phase6-pingcastle-before.png)
+![PingCastle before](../Screenshots/phase6-pingcastle-before.png)
 
 Domain Risk Level: **50/100**
 - Stale Objects: 40/100 (10 rules matched)
@@ -36,10 +36,10 @@ Domain Risk Level: **50/100**
 | Schema Admins group not empty | 10 | Removed the standing member |
 | Admins not in Protected Users group | 10 | Added both admin accounts to Protected Users |
 
-![Admin sensitive flag](../screenshots/phase6-admin-sensitive-flag.png)
-![Recycle Bin enabled](../screenshots/phase6-recyclebin-enabled.png)
-![Schema Admins empty](../screenshots/phase6-schemaadmins-empty.png)
-![Protected Users members](../screenshots/phase6-protectedusers-members.png)
+![Admin sensitive flag](../Screenshots/phase6-admin-sensitive-flag.png)
+![Recycle Bin enabled](../Screenshots/phase6-recyclebin-enabled.png)
+![Schema Admins empty](../Screenshots/phase6-schemaadmins-empty.png)
+![Protected Users members](../Screenshots/phase6-protectedusers-members.png)
 
 ## Anomalies — fixed
 
@@ -50,23 +50,23 @@ Domain Risk Level: **50/100**
 | LDAP authentication without signature enforcement | 5 | Set "Domain controller: LDAP server signing requirements" to Require Signing |
 | Hardened Paths modified to lower security level | 5 | Reverted UNC Hardened Paths GPO setting to secure default |
 
-![Backup schedule](../screenshots/phase6-backup-schedule.png)
-![Audit policy](../screenshots/phase6-auditpol-policy.png)
-![LDAP signing required](../screenshots/phase6-ldap-signing-required.png)
-![Hardened Paths reverted](../screenshots/phase6-hardenedpaths-default.png)
+![Backup schedule](../Screenshots/phase6-backup-schedule.png)
+![Audit policy](../Screenshots/phase6-auditpol-policy.png)
+![LDAP signing required](../Screenshots/phase6-ldap-signing-required.png)
+![Hardened Paths reverted](../Screenshots/phase6-hardenedpaths-default.png)
 
 ## Additional hardening (not scored by PingCastle, done anyway)
 
 - Disabled SMBv1
 - Installed Sysmon on DC01 and WIN11-01 with a non-default config
 
-![SMB1 disabled](../screenshots/phase6-smb1-disabled.png)
-![Sysmon running on DC01](../screenshots/phase6-sysmon-dc01-running.png)
-![Sysmon events on WIN11-01](../screenshots/phase6-sysmon-win11-events.png)
+![SMB1 disabled](../Screenshots/phase6-smb1-disabled.png)
+![Sysmon running on DC01](../Screenshots/phase6-sysmon-dc01-running.png)
+![Sysmon events on WIN11-01](../Screenshots/phase6-sysmon-win11-events.png)
 
 ## Result
 
-![PingCastle after](../screenshots/phase6-pingcastle-after.png)
+![PingCastle after](../Screenshots/phase6-pingcastle-after.png)
 
 Domain Risk Level: **10/100**
 - Stale Objects: 10/100
